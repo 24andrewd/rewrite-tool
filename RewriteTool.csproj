@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>Rewrite</AssemblyName>
+    <RootNamespace>RewriteTool</RootNamespace>
+    <Version>1.0.0</Version>
+    <Product>Rewrite</Product>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <!-- Lets the project compile on Linux/macOS CI runners too -->
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+</Project>
